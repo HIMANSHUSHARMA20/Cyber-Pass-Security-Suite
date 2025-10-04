@@ -51,6 +51,7 @@ You must have **Python 3.x** installed on your operating system (Windows, macOS,
 The following dependencies are required. You can use the provided `requirements.txt` file (if you create one) to install them.
 
 | Library | Purpose |
+| :--- | :--- |
 | **`argon2-cffi`** | Provides the Argon2id key derivation function. |
 | **`pyperclip`** | Manages cross-platform copying of generated passwords to the clipboard. |
 
@@ -80,4 +81,4 @@ The following dependencies are required. You can use the provided `requirements.
     *Note: If you create a `requirements.txt` file containing only `argon2-cffi` and `pyperclip`, you can simply run `pip install -r requirements.txt`.*
 
 3.  **Run the Application:**
-    Launch the GUI by executing the Python script
+    Launch the GUI by executing the Python script.
